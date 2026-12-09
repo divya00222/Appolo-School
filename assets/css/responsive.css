@@ -1,0 +1,220 @@
+/* ==========================================================================
+   Apollo Om English Boarding School — Responsive Rules
+   Desktop (>= 1200px) | Tablet (768px - 1199px) | Mobile (< 768px)
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .brand-title-main {
+    font-size: 1.25rem;
+  }
+
+  .brand-title-sub {
+    font-size: 0.76rem;
+  }
+
+  .main-nav .nav-link {
+    font-size: 0.84rem;
+    padding: 6px 9px !important;
+  }
+
+  .btn-school-gold {
+    padding: 9px 18px;
+    font-size: 0.85rem;
+  }
+
+  .hero-slider-wrapper {
+    height: 490px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .navbar-brand-logo {
+    height: 46px;
+    width: 46px;
+  }
+
+  .main-nav {
+    padding: 14px 0 8px;
+  }
+
+  .main-nav .nav-link {
+    padding: 9px 14px !important;
+    margin-bottom: 4px;
+  }
+
+  .hero-slider-wrapper {
+    height: 480px;
+  }
+
+  .hero-blue-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(7, 36, 86, 0.95) 0%,
+      rgba(11, 52, 125, 0.86) 58%,
+      rgba(16, 70, 160, 0.45) 100%
+    );
+  }
+
+  .highlights-section {
+    margin-top: -24px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .highlight-item {
+    border-bottom: 1px solid #e9eff8;
+  }
+
+  .facilities-banner {
+    padding: 28px 22px;
+  }
+
+  .about-photo-frame img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .top-info-bar {
+    font-size: 0.75rem;
+    padding: 6px 0;
+  }
+
+  .top-social-links {
+    gap: 10px;
+  }
+
+  .brand-title-main {
+    font-size: 1.15rem;
+  }
+
+  .brand-title-sub {
+    font-size: 0.72rem;
+  }
+
+  .hero-slider-wrapper {
+    height: 440px;
+  }
+
+  .hero-content-layer {
+    padding-bottom: 52px;
+  }
+
+  .hero-blue-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 36, 86, 0.88) 0%,
+      rgba(11, 52, 125, 0.85) 65%,
+      rgba(7, 36, 86, 0.94) 100%
+    );
+  }
+
+  .hero-slider-arrow {
+    width: 32px;
+    height: 32px;
+    top: 42%;
+  }
+
+  .hero-slider-arrow.prev {
+    left: 8px;
+  }
+
+  .hero-slider-arrow.next {
+    right: 8px;
+  }
+
+  .hero-slider-dots {
+    bottom: 48px;
+  }
+
+  .hero-bottom-curve {
+    height: 48px;
+  }
+
+  .highlights-section {
+    margin-top: -16px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlight-item:last-child {
+    grid-column: span 2;
+    border-bottom: none;
+  }
+
+  .about-section,
+  .academics-section {
+    padding: 42px 0;
+  }
+
+  .facilities-section,
+  .teachers-section,
+  .gallery-admission-section {
+    padding: 14px 0 44px;
+  }
+
+  .gallery-preview-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .admission-promo-card {
+    padding: 28px 22px;
+  }
+
+  .floating-whatsapp {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3rem;
+    right: 14px;
+    bottom: 68px;
+  }
+
+  .back-to-top-btn {
+    width: 40px;
+    height: 40px;
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .btn-school-gold,
+  .btn-hero-video {
+    padding: 9px 16px;
+    font-size: 0.83rem;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-item {
+    border-right: none;
+  }
+
+  .highlight-item:last-child {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="Senior Teacher placeholder portrait">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5edf9"/>
+      <stop offset="100%" stop-color="#f4f8ff"/>
+    </linearGradient>
+    <linearGradient id="suit3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173a75"/>
+      <stop offset="100%" stop-color="#0b234d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="340" fill="url(#bg3)"/>
+  <circle cx="160" cy="118" r="50" fill="#c9d7ef"/>
+  <path d="M114 118 C114 74 206 74 206 118 L208 164 L112 164 Z" fill="#172c50" opacity="0.9"/>
+  <circle cx="160" cy="120" r="37" fill="#d9e4f5"/>
+  <path d="M124 110 C136 86 184 86 196 110 C178 98 142 98 124 110 Z" fill="#172c50"/>
+  <path d="M58 340 C64 252 104 226 160 226 C216 226 256 252 262 340 Z" fill="url(#suit3)"/>
+  <polygon points="134,226 160,295 186,226" fill="#ffffff"/>
+  <polygon points="154,234 166,234 163,286 160,295 157,286" fill="#1d4fa3"/>
+  <circle cx="208" cy="282" r="10" fill="#f5b800" opacity="0.9"/>
+</svg>

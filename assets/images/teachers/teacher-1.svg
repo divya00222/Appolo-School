@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="Principal placeholder portrait">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5edf9"/>
+      <stop offset="100%" stop-color="#f4f8ff"/>
+    </linearGradient>
+    <linearGradient id="suit1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173a75"/>
+      <stop offset="100%" stop-color="#0b234d"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="340" fill="url(#bg1)"/>
+  <circle cx="160" cy="118" r="50" fill="#c9d7ef"/>
+  <path d="M116 112 C116 74 204 74 204 112 L204 148 C204 156 196 164 188 164 L132 164 C124 164 116 156 116 148 Z" fill="#1b3158" opacity="0.9"/>
+  <circle cx="160" cy="120" r="38" fill="#d9e4f5"/>
+  <path d="M126 112 C132 82 188 82 194 112 C180 100 140 100 126 112 Z" fill="#172c50"/>
+  <!-- Shoulders & Navy Blazer -->
+  <path d="M58 340 C64 252 104 226 160 226 C216 226 256 252 262 340 Z" fill="url(#suit1)"/>
+  <polygon points="134,226 160,295 186,226" fill="#ffffff"/>
+  <polygon points="154,234 166,234 163,286 160,295 157,286" fill="#1d4fa3"/>
+  <rect x="200" y="274" width="24" height="24" rx="12" fill="#f5b800" opacity="0.9"/>
+</svg>

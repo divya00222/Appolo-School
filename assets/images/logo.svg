@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Apollo Om English Boarding School Crest">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="50%" stop-color="#f5b800"/>
+      <stop offset="100%" stop-color="#d49500"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1348a8"/>
+      <stop offset="100%" stop-color="#072456"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Wreath Left & Right Leaves -->
+  <g fill="url(#goldGrad)">
+    <ellipse cx="26" cy="84" rx="10" ry="5" transform="rotate(-35 26 84)"/>
+    <ellipse cx="24" cy="68" rx="10" ry="5" transform="rotate(-18 24 68)"/>
+    <ellipse cx="28" cy="52" rx="10" ry="5" transform="rotate(4 28 52)"/>
+    <ellipse cx="37" cy="37" rx="9" ry="4.5" transform="rotate(24 37 37)"/>
+    <ellipse cx="32" cy="100" rx="10" ry="5" transform="rotate(-52 32 100)"/>
+    <ellipse cx="43" cy="115" rx="10" ry="5" transform="rotate(-68 43 115)"/>
+    <ellipse cx="57" cy="127" rx="10" ry="5" transform="rotate(-82 57 127)"/>
+    <ellipse cx="134" cy="84" rx="10" ry="5" transform="rotate(35 134 84)"/>
+    <ellipse cx="136" cy="68" rx="10" ry="5" transform="rotate(18 136 68)"/>
+    <ellipse cx="132" cy="52" rx="10" ry="5" transform="rotate(-4 132 52)"/>
+    <ellipse cx="123" cy="37" rx="9" ry="4.5" transform="rotate(-24 123 37)"/>
+    <ellipse cx="128" cy="100" rx="10" ry="5" transform="rotate(52 128 100)"/>
+    <ellipse cx="117" cy="115" rx="10" ry="5" transform="rotate(68 117 115)"/>
+    <ellipse cx="103" cy="127" rx="10" ry="5" transform="rotate(82 103 127)"/>
+    <path d="M54 134 Q80 146 106 134 L102 142 Q80 153 58 142 Z"/>
+  </g>
+  <!-- Top Star & Graduation Cap Accent -->
+  <polygon points="80,10 83,18 91,18 85,23 87,31 80,26 73,31 75,23 69,18 77,18" fill="url(#goldGrad)"/>
+  <polygon points="61,20 63,25 68,25 64,28 65,33 61,30 57,33 58,28 54,25 59,25" fill="url(#goldGrad)"/>
+  <polygon points="99,20 101,25 106,25 102,28 103,33 99,30 95,33 96,28 92,25 97,25" fill="url(#goldGrad)"/>
+  <!-- Main Shield -->
+  <path d="M40 40 L120 40 L120 82 C120 109 98 126 80 135 C62 126 40 109 40 82 Z" fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="5"/>
+  <path d="M46 46 L114 46 L114 81 C114 104 95 119 80 127 C65 119 46 104 46 81 Z" fill="none" stroke="#ffd54f" stroke-width="1.5" opacity="0.65"/>
+  <!-- Graduation Cap inside Shield Top -->
+  <polygon points="80,50 102,59 80,68 58,59" fill="url(#goldGrad)"/>
+  <rect x="70" y="64" width="20" height="6" rx="2" fill="#f5b800"/>
+  <line x1="99" y1="60" x2="99" y2="71" stroke="#ffd54f" stroke-width="2"/>
+  <!-- Torch / Rising Knowledge Light -->
+  <path d="M80 71 C84 76 85 81 80 85 C75 81 76 76 80 71 Z" fill="#ffd54f"/>
+  <!-- Open Book -->
+  <path d="M54 88 Q67 83 80 90 Q93 83 106 88 L106 107 Q93 102 80 109 Q67 102 54 107 Z" fill="#ffffff"/>
+  <line x1="80" y1="90" x2="80" y2="109" stroke="#0d3c8c" stroke-width="2"/>
+  <path d="M58 93 Q68 90 76 94 M58 99 Q68 96 76 100 M84 94 Q92 90 102 93 M84 100 Q92 96 102 99" stroke="#1348a8" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

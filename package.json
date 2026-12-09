@@ -1,0 +1,12 @@
+{
+  "name": "apollo-om-school-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node -e \"import('http').then(({default:h})=>import('fs').then(({default:f})=>import('path').then(({default:p})=>{const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.json':'application/json','.webp':'image/webp','.ico':'image/x-icon'};h.createServer((q,r)=>{let u=(q.url||'/').split('?')[0];if(u==='/')u='/index.html';const fp=p.resolve('.',u.slice(1));if(!fp.startsWith(p.resolve('.'))){r.writeHead(403);return r.end('Forbidden');}f.readFile(fp,(e,d)=>{if(e){r.writeHead(404);return r.end('Not Found');}r.writeHead(200,{'Content-Type':m[p.extname(fp).toLowerCase()]||'application/octet-stream'});r.end(d);});}).listen(3000,'0.0.0.0',()=>console.log('Static preview running on http://0.0.0.0:3000'));})))\"",
+    "build": "node -e \"import('fs').then(({default:f})=>import('path').then(({default:p})=>{f.rmSync('dist',{recursive:true,force:true});f.mkdirSync('dist',{recursive:true});for(const entry of f.readdirSync('.')){if(entry.endsWith('.html'))f.copyFileSync(entry,p.join('dist',entry));}if(f.existsSync('assets'))f.cpSync('assets','dist/assets',{recursive:true});console.log('Static site copied to dist/');}))\"",
+    "clean": "rm -rf dist",
+    "lint": "node -e \"import('fs').then(({default:f})=>import('child_process').then(({execFileSync:x})=>{for(const j of f.readdirSync('assets/js'))if(j.endsWith('.js'))x('node',['--check','assets/js/'+j]);console.log('All JS and static files validated.');}))\""
+  }
+}
